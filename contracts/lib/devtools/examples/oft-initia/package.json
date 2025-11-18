@@ -46,7 +46,7 @@
   "dependencies": {
     "@initia/initia.js": "^0.2.28",
     "@types/glob": "^8.1.0",
-    "glob": "^11.0.1"
+    "glob": "^11.1.0"
   },
   "devDependencies": {
     "@aptos-labs/ts-sdk": "^1.33.1",
